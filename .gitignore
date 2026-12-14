@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Medical datasets
+data/raw/*
+data/processed/*
+*.zip
+*.mat
+*.dat
+*.hea
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.pt
+
+# Environment variables
+.env
+
+# Big Data runtime files
+logs/
+checkpoints/
+spark-warehouse/
+metastore_db/
