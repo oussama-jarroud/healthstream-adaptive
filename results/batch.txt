@@ -1,0 +1,637 @@
+Pandas read, group and write (s) 0.058001000026706606
+             alarm_type  label  recordings
+               Asystole      0         100
+               Asystole      1          22
+            Bradycardia      0          43
+            Bradycardia      1          46
+            Tachycardia      0           9
+            Tachycardia      1         131
+Ventricular_Flutter_Fib      0          52
+Ventricular_Flutter_Fib      1           6
+Ventricular_Tachycardia      0         252
+Ventricular_Tachycardia      1          89
+193 NodeManager
+373 Jps
+72 DataNode
+Python 3.10.12
+194 NodeManager
+373 Jps
+73 DataNode
+Python 3.10.12
+241 NameNode
+437 SecondaryNameNode
+1689 Jps
+717 ResourceManager
+Configured Capacity: 2162202353664 (1.97 TB)
+Present Capacity: 2007680671744 (1.83 TB)
+DFS Remaining: 2007680548864 (1.83 TB)
+DFS Used: 122880 (120 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups:
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (2):
+
+Name: 172.20.0.3:9866 (hadoop-slave1.hadoop)
+Hostname: hadoop-slave1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 22268485632 (20.74 GB)
+DFS Remaining: 1003840274432 (934.90 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.85%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 14 23:11:03 GMT 2026
+Last Block Report: Mon Dec 14 22:43:23 GMT 2026
+Num of Blocks: 3
+
+
+Name: 172.20.0.4:9866 (hadoop-slave2.hadoop)
+Hostname: hadoop-slave2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 22268485632 (20.74 GB)
+DFS Remaining: 1003840274432 (934.90 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.85%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 14 23:11:03 GMT 2026
+Last Block Report: Mon Dec 14 22:43:23 GMT 2026
+Num of Blocks: 3
+
+
+2026-12-14 23:11:07,078 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at hadoop-master/172.20.0.2:8032
+Total Nodes:2
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+hadoop-slave1:42385	        RUNNING	hadoop-slave1:8042	                           0
+hadoop-slave2:37951	        RUNNING	hadoop-slave2:8042	                           0
+Verified raw/a103l.hea
+Verified raw/a103l.mat
+Verified raw/a104s.hea
+Verified raw/a104s.mat
+Verified raw/a142s.hea
+Verified raw/a142s.mat
+Verified raw/a161l.hea
+Verified raw/a161l.mat
+Verified processed/recording_inventory.csv
+Found 8 items
+-rw-r--r--   2 root supergroup        195 2026-12-14 23:11 /healthstream/raw/a103l.hea
+-rw-r--r--   2 root supergroup    483.4 K 2026-12-14 23:11 /healthstream/raw/a103l.mat
+-rw-r--r--   2 root supergroup        199 2026-12-14 23:11 /healthstream/raw/a104s.hea
+-rw-r--r--   2 root supergroup    439.5 K 2026-12-14 23:11 /healthstream/raw/a104s.mat
+-rw-r--r--   2 root supergroup        232 2026-12-14 23:11 /healthstream/raw/a142s.hea
+-rw-r--r--   2 root supergroup    586.0 K 2026-12-14 23:11 /healthstream/raw/a142s.mat
+-rw-r--r--   2 root supergroup        235 2026-12-14 23:11 /healthstream/raw/a161l.hea
+-rw-r--r--   2 root supergroup    644.6 K 2026-12-14 23:11 /healthstream/raw/a161l.mat
+Found 1 items
+-rw-r--r--   2 root supergroup     98.9 K 2026-12-14 23:11 /healthstream/processed/recording_inventory.csv
+195      390      /healthstream/raw/a103l.hea
+483.4 K  966.8 K  /healthstream/raw/a103l.mat
+199      398      /healthstream/raw/a104s.hea
+439.5 K  879.0 K  /healthstream/raw/a104s.mat
+232      464      /healthstream/raw/a142s.hea
+586.0 K  1.1 M    /healthstream/raw/a142s.mat
+235      470      /healthstream/raw/a161l.hea
+644.6 K  1.3 M    /healthstream/raw/a161l.mat
+Connecting to namenode via http://hadoop-master:9870/fsck?ugi=root&files=1&blocks=1&locations=1&path=%2Fhealthstream
+FSCK started by root (auth:SIMPLE) from /172.20.0.2 for path /healthstream at Mon Dec 14 23:11:57 GMT 2026
+
+/healthstream <dir>
+/healthstream/processed <dir>
+/healthstream/processed/recording_inventory.csv 101259 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741836_1012 len=101259 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK], DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK]]
+
+/healthstream/raw <dir>
+/healthstream/raw/a103l.hea 195 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741828_1004 len=195 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK], DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK]]
+
+/healthstream/raw/a103l.mat 495024 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741829_1005 len=495024 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK], DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK]]
+
+/healthstream/raw/a104s.hea 199 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741830_1006 len=199 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK], DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK]]
+
+/healthstream/raw/a104s.mat 450024 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741831_1007 len=450024 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK], DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK]]
+
+/healthstream/raw/a142s.hea 232 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741832_1008 len=232 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK], DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK]]
+
+/healthstream/raw/a142s.mat 600024 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741833_1009 len=600024 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK], DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK]]
+
+/healthstream/raw/a161l.hea 235 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741834_1010 len=235 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK], DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK]]
+
+/healthstream/raw/a161l.mat 660024 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-478609778-127.0.0.1-1711590937633:blk_1073741835_1011 len=660024 Live_repl=2  [DatanodeInfoWithStorage[172.20.0.3:9866,DS-1dd02904-e777-4b7c-86e7-87096a9a9413,DISK], DatanodeInfoWithStorage[172.20.0.4:9866,DS-2f17e30f-c6e5-4090-961b-6fe80d75c027,DISK]]
+
+/healthstream/results <dir>
+/healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75 <dir>
+
+Status: HEALTHY
+ Number of data-nodes:	2
+ Number of racks:		1
+ Total dirs:			5
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	2307216 B
+ Total files:	9
+ Total blocks (validated):	9 (avg. block size 256357 B)
+ Minimally replicated blocks:	9 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	2
+ Average block replication:	2.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Mon Dec 14 23:11:58 GMT 2026 in 43 milliseconds
+
+
+The filesystem under path '/healthstream' is HEALTHY
+MapReduce on YARN
+packageJobJar: [/tmp/hadoop-unjar2859172129154467532/] [] /tmp/streamjob6278877278990895726.jar tmpDir=null
+2026-12-14 23:12:03,974 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at hadoop-master/172.20.0.2:8032
+2026-12-14 23:12:04,942 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at hadoop-master/172.20.0.2:8032
+2026-12-14 23:12:06,547 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1797288248496_0001
+2026-12-14 23:12:09,094 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 23:12:09,366 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 23:12:10,170 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797288248496_0001
+2026-12-14 23:12:10,170 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 23:12:10,765 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 23:12:10,766 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 23:12:13,825 INFO impl.YarnClientImpl: Submitted application application_1797288248496_0001
+2026-12-14 23:12:13,974 INFO mapreduce.Job: The url to track the job: http://hadoop-master:8088/proxy/application_1797288248496_0001/
+2026-12-14 23:12:13,980 INFO mapreduce.Job: Running job: job_1797288248496_0001
+2026-12-14 23:12:47,604 INFO mapreduce.Job: Job job_1797288248496_0001 running in uber mode : false
+2026-12-14 23:12:47,626 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 23:13:26,418 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 23:13:44,793 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 23:13:45,883 INFO mapreduce.Job: Job job_1797288248496_0001 completed successfully
+2026-12-14 23:13:46,605 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=17928
+		FILE: Number of bytes written=875864
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=105603
+		HDFS: Number of bytes written=213
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=63199
+		Total time spent by all reduces in occupied slots (ms)=15103
+		Total time spent by all map tasks (ms)=63199
+		Total time spent by all reduce tasks (ms)=15103
+		Total vcore-milliseconds taken by all map tasks=63199
+		Total vcore-milliseconds taken by all reduce tasks=15103
+		Total megabyte-milliseconds taken by all map tasks=64715776
+		Total megabyte-milliseconds taken by all reduce tasks=15465472
+	Map-Reduce Framework
+		Map input records=751
+		Map output records=750
+		Map output bytes=16422
+		Map output materialized bytes=17934
+		Input split bytes=248
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=10
+		Reduce shuffle bytes=17934
+		Reduce input records=750
+		Reduce output records=10
+		Spilled Records=1500
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=3319
+		CPU time spent (ms)=14420
+		Physical memory (bytes) snapshot=767975424
+		Virtual memory (bytes) snapshot=5849784320
+		Total committed heap usage (bytes)=545783808
+		Peak Map Physical memory (bytes)=284786688
+		Peak Map Virtual memory (bytes)=1947836416
+		Peak Reduce Physical memory (bytes)=199458816
+		Peak Reduce Virtual memory (bytes)=1955811328
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters
+		Bytes Read=105355
+	File Output Format Counters
+		Bytes Written=213
+2026-12-14 23:13:46,607 INFO streaming.StreamJob: Output directory: /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/mr
+
+real	1m48.879s
+user	0m22.193s
+sys	0m4.578s
+alarm_type,label,recordings
+Asystole,0,100
+Asystole,1,22
+Bradycardia,0,43
+Bradycardia,1,46
+Tachycardia,0,9
+Tachycardia,1,131
+Ventricular_Flutter_Fib,0,52
+Ventricular_Flutter_Fib,1,6
+Ventricular_Tachycardia,0,252
+Ventricular_Tachycardia,1,89
+Spark local driver with HDFS input
+26/12/16 08:35:56 INFO SparkContext: Running Spark version 3.5.1
+26/12/16 08:35:56 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/16 08:35:56 INFO SparkContext: Java version 1.8.0_402
+26/12/16 08:35:59 INFO ResourceUtils: ==============================================================
+26/12/16 08:35:59 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/16 08:35:59 INFO ResourceUtils: ==============================================================
+26/12/16 08:35:59 INFO SparkContext: Submitted application: HealthStream counts
+26/12/16 08:36:00 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/16 08:36:00 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/16 08:36:00 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/16 08:36:01 INFO SecurityManager: Changing view acls to: root
+26/12/16 08:36:01 INFO SecurityManager: Changing modify acls to: root
+26/12/16 08:36:01 INFO SecurityManager: Changing view acls groups to:
+26/12/16 08:36:01 INFO SecurityManager: Changing modify acls groups to:
+26/12/16 08:36:01 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/16 08:36:04 INFO Utils: Successfully started service 'sparkDriver' on port 34369.
+26/12/16 08:36:04 INFO SparkEnv: Registering MapOutputTracker
+26/12/16 08:36:07 INFO SparkEnv: Registering BlockManagerMaster
+26/12/16 08:36:09 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/16 08:36:09 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/16 08:36:09 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/16 08:36:10 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-c59ad802-7592-4703-a645-7cde8173e661
+26/12/16 08:36:10 INFO MemoryStore: MemoryStore started with capacity 93.3 MiB
+26/12/16 08:36:10 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/16 08:36:11 INFO Executor: Starting executor ID driver on host hadoop-master
+26/12/16 08:36:11 INFO Executor: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/16 08:36:11 INFO Executor: Java version 1.8.0_402
+26/12/16 08:36:11 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/16 08:36:11 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@511d70c3 for default.
+26/12/16 08:36:12 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33479.
+26/12/16 08:36:12 INFO NettyBlockTransferService: Server created on hadoop-master:33479
+26/12/16 08:36:12 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/16 08:36:12 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, hadoop-master, 33479, None)
+26/12/16 08:36:12 INFO BlockManagerMasterEndpoint: Registering block manager hadoop-master:33479 with 93.3 MiB RAM, BlockManagerId(driver, hadoop-master, 33479, None)
+26/12/16 08:36:12 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, hadoop-master, 33479, None)
+26/12/16 08:36:12 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, hadoop-master, 33479, None)
+Spark 3.5.1 master local[2]
+26/12/16 08:36:32 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/16 08:36:32 INFO SharedState: Warehouse path is 'file:/tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark-warehouse'.
+26/12/16 08:37:00 INFO InMemoryFileIndex: It took 1070 ms to list leaf files for 1 paths.
+26/12/16 08:37:01 INFO InMemoryFileIndex: It took 96 ms to list leaf files for 1 paths.
+26/12/16 08:37:55 INFO FileSourceStrategy: Pushed Filters:
+26/12/16 08:37:55 INFO FileSourceStrategy: Post-Scan Filters: (length(trim(value#0, None)) > 0)
+26/12/16 08:38:07 INFO CodeGenerator: Code generated in 4314.398994 ms
+26/12/16 08:38:07 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 353.7 KiB, free 93.0 MiB)
+26/12/16 08:38:09 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 92.9 MiB)
+26/12/16 08:38:09 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on hadoop-master:33479 (size: 35.0 KiB, free: 93.3 MiB)
+26/12/16 08:38:09 INFO SparkContext: Created broadcast 0 from csv at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:09 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 08:38:11 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:11 INFO DAGScheduler: Got job 0 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 08:38:11 INFO DAGScheduler: Final stage: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0)
+26/12/16 08:38:12 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 08:38:12 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:12 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 08:38:12 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 13.5 KiB, free 92.9 MiB)
+26/12/16 08:38:12 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.4 KiB, free 92.9 MiB)
+26/12/16 08:38:12 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on hadoop-master:33479 (size: 6.4 KiB, free: 93.3 MiB)
+26/12/16 08:38:12 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:12 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:12 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/16 08:38:13 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (hadoop-master, executor driver, partition 0, ANY, 8250 bytes)
+26/12/16 08:38:13 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+26/12/16 08:38:16 INFO CodeGenerator: Code generated in 75.299957 ms
+26/12/16 08:38:16 INFO FileScanRDD: Reading File path: hdfs://hadoop-master:9000/healthstream/processed/recording_inventory.csv, range: 0-101259, partition values: [empty row]
+26/12/16 08:38:16 INFO CodeGenerator: Code generated in 66.749284 ms
+26/12/16 08:38:20 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 1876 bytes result sent to driver
+26/12/16 08:38:20 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 6883 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:20 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool
+26/12/16 08:38:20 INFO DAGScheduler: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0) finished in 7.933 s
+26/12/16 08:38:20 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 08:38:20 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/16 08:38:20 INFO DAGScheduler: Job 0 finished: csv at NativeMethodAccessorImpl.java:0, took 8.409934 s
+26/12/16 08:38:20 INFO CodeGenerator: Code generated in 72.482131 ms
+26/12/16 08:38:21 INFO FileSourceStrategy: Pushed Filters:
+26/12/16 08:38:21 INFO FileSourceStrategy: Post-Scan Filters:
+26/12/16 08:38:21 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 353.7 KiB, free 92.6 MiB)
+26/12/16 08:38:21 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 92.5 MiB)
+26/12/16 08:38:21 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on hadoop-master:33479 (size: 35.0 KiB, free: 93.2 MiB)
+26/12/16 08:38:21 INFO SparkContext: Created broadcast 2 from csv at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:21 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 08:38:24 INFO FileSourceStrategy: Pushed Filters:
+26/12/16 08:38:24 INFO FileSourceStrategy: Post-Scan Filters:
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[alarm_type#31, label#32], functions=[count(1)])
+   +- Exchange hashpartitioning(alarm_type#31, label#32, 2), ENSURE_REQUIREMENTS, [plan_id=33]
+      +- HashAggregate(keys=[alarm_type#31, label#32], functions=[partial_count(1)])
+         +- FileScan csv [alarm_type#31,label#32] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[hdfs://hadoop-master:9000/healthstream/processed/recording_inventory.csv], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<alarm_type:string,label:string>
+
+
+26/12/16 08:38:24 INFO FileSourceStrategy: Pushed Filters:
+26/12/16 08:38:24 INFO FileSourceStrategy: Post-Scan Filters:
+26/12/16 08:38:26 INFO CodeGenerator: Code generated in 939.648367 ms
+26/12/16 08:38:26 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 353.6 KiB, free 92.2 MiB)
+26/12/16 08:38:26 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 35.1 KiB, free 92.1 MiB)
+26/12/16 08:38:26 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on hadoop-master:33479 (size: 35.1 KiB, free: 93.2 MiB)
+26/12/16 08:38:26 INFO SparkContext: Created broadcast 3 from parquet at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:27 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 08:38:27 INFO DAGScheduler: Registering RDD 13 (parquet at NativeMethodAccessorImpl.java:0) as input to shuffle 0
+26/12/16 08:38:27 INFO DAGScheduler: Got map stage job 1 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 08:38:27 INFO DAGScheduler: Final stage: ShuffleMapStage 1 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 08:38:27 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 08:38:27 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:27 INFO DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[13] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 08:38:27 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 40.8 KiB, free 92.1 MiB)
+26/12/16 08:38:27 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 19.1 KiB, free 92.1 MiB)
+26/12/16 08:38:27 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on hadoop-master:33479 (size: 19.1 KiB, free: 93.2 MiB)
+26/12/16 08:38:27 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:27 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[13] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:27 INFO TaskSchedulerImpl: Adding task set 1.0 with 1 tasks resource profile 0
+26/12/16 08:38:27 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (hadoop-master, executor driver, partition 0, ANY, 8239 bytes)
+26/12/16 08:38:27 INFO Executor: Running task 0.0 in stage 1.0 (TID 1)
+26/12/16 08:38:28 INFO CodeGenerator: Code generated in 308.370932 ms
+26/12/16 08:38:28 INFO CodeGenerator: Code generated in 122.358861 ms
+26/12/16 08:38:29 INFO CodeGenerator: Code generated in 121.369726 ms
+26/12/16 08:38:29 INFO BlockManagerInfo: Removed broadcast_1_piece0 on hadoop-master:33479 in memory (size: 6.4 KiB, free: 93.2 MiB)
+26/12/16 08:38:29 INFO CodeGenerator: Code generated in 54.862243 ms
+26/12/16 08:38:29 INFO CodeGenerator: Code generated in 59.128711 ms
+26/12/16 08:38:30 INFO FileScanRDD: Reading File path: hdfs://hadoop-master:9000/healthstream/processed/recording_inventory.csv, range: 0-101259, partition values: [empty row]
+26/12/16 08:38:31 INFO Executor: Finished task 0.0 in stage 1.0 (TID 1). 2608 bytes result sent to driver
+26/12/16 08:38:31 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 3277 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:31 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool
+26/12/16 08:38:31 INFO DAGScheduler: ShuffleMapStage 1 (parquet at NativeMethodAccessorImpl.java:0) finished in 3.467 s
+26/12/16 08:38:31 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 08:38:31 INFO DAGScheduler: running: Set()
+26/12/16 08:38:31 INFO DAGScheduler: waiting: Set()
+26/12/16 08:38:31 INFO DAGScheduler: failed: Set()
+26/12/16 08:38:31 INFO ShufflePartitionsUtil: For shuffle(0), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/16 08:38:31 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/16 08:38:32 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/16 08:38:32 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/16 08:38:32 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/16 08:38:32 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/16 08:38:32 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/16 08:38:32 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/16 08:38:32 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/16 08:38:32 INFO CodeGenerator: Code generated in 157.375388 ms
+26/12/16 08:38:32 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:32 INFO DAGScheduler: Got job 2 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 08:38:32 INFO DAGScheduler: Final stage: ResultStage 3 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 08:38:32 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/12/16 08:38:32 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:32 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[16] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 08:38:33 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 244.6 KiB, free 91.9 MiB)
+26/12/16 08:38:33 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 91.6 KiB, free 91.8 MiB)
+26/12/16 08:38:33 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on hadoop-master:33479 (size: 91.6 KiB, free: 93.1 MiB)
+26/12/16 08:38:33 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:33 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 3 (MapPartitionsRDD[16] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:33 INFO TaskSchedulerImpl: Adding task set 3.0 with 1 tasks resource profile 0
+26/12/16 08:38:33 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 2) (hadoop-master, executor driver, partition 0, NODE_LOCAL, 7615 bytes)
+26/12/16 08:38:33 INFO Executor: Running task 0.0 in stage 3.0 (TID 2)
+26/12/16 08:38:33 INFO ShuffleBlockFetcherIterator: Getting 1 (435.0 B) non-empty blocks including 1 (435.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/16 08:38:33 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 167 ms
+26/12/16 08:38:34 INFO CodeGenerator: Code generated in 73.109068 ms
+26/12/16 08:38:34 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/16 08:38:34 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/16 08:38:34 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/16 08:38:34 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/16 08:38:34 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/16 08:38:34 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/16 08:38:34 INFO CodecConfig: Compression: SNAPPY
+26/12/16 08:38:34 INFO CodecConfig: Compression: SNAPPY
+26/12/16 08:38:34 INFO ParquetOutputFormat: ParquetRecordWriter [block size: 134217728b, row group padding size: 8388608b, validating: false]
+26/12/16 08:38:35 INFO ParquetWriteSupport: Initialized Parquet WriteSupport with Catalyst schema:
+{
+  "type" : "struct",
+  "fields" : [ {
+    "name" : "alarm_type",
+    "type" : "string",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "label",
+    "type" : "string",
+    "nullable" : true,
+    "metadata" : { }
+  }, {
+    "name" : "recordings",
+    "type" : "long",
+    "nullable" : false,
+    "metadata" : { }
+  } ]
+}
+and corresponding Parquet message type:
+message spark_schema {
+  optional binary alarm_type (STRING);
+  optional binary label (STRING);
+  required int64 recordings;
+}
+
+
+26/12/16 08:38:35 INFO CodecPool: Got brand-new compressor [.snappy]
+26/12/16 08:38:39 INFO BlockManagerInfo: Removed broadcast_4_piece0 on hadoop-master:33479 in memory (size: 19.1 KiB, free: 93.1 MiB)
+26/12/16 08:38:44 INFO FileOutputCommitter: Saved output of task 'attempt_202612160838327605114379375746427_0003_m_000000_2' to hdfs://hadoop-master:9000/healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet/_temporary/0/task_202612160838327605114379375746427_0003_m_000000
+26/12/16 08:38:44 INFO SparkHadoopMapRedUtil: attempt_202612160838327605114379375746427_0003_m_000000_2: Committed. Elapsed time: 71 ms.
+26/12/16 08:38:44 INFO Executor: Finished task 0.0 in stage 3.0 (TID 2). 6180 bytes result sent to driver
+26/12/16 08:38:44 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 2) in 11561 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:44 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool
+26/12/16 08:38:44 INFO DAGScheduler: ResultStage 3 (parquet at NativeMethodAccessorImpl.java:0) finished in 11.858 s
+26/12/16 08:38:44 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 08:38:44 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/12/16 08:38:44 INFO DAGScheduler: Job 2 finished: parquet at NativeMethodAccessorImpl.java:0, took 11.964036 s
+26/12/16 08:38:44 INFO FileFormatWriter: Start to commit write Job 72bfe4c2-8232-41b2-bac7-23f1edacddb4.
+26/12/16 08:38:45 INFO FileFormatWriter: Write Job 72bfe4c2-8232-41b2-bac7-23f1edacddb4 committed. Elapsed time: 640 ms.
+26/12/16 08:38:45 INFO FileFormatWriter: Finished processing stats for write job 72bfe4c2-8232-41b2-bac7-23f1edacddb4.
+26/12/16 08:38:45 INFO InMemoryFileIndex: It took 40 ms to list leaf files for 1 paths.
+26/12/16 08:38:46 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 08:38:46 INFO DAGScheduler: Got job 3 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 08:38:46 INFO DAGScheduler: Final stage: ResultStage 4 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 08:38:46 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 08:38:46 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:46 INFO DAGScheduler: Submitting ResultStage 4 (MapPartitionsRDD[18] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 08:38:46 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 104.3 KiB, free 91.7 MiB)
+26/12/16 08:38:46 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 37.8 KiB, free 91.7 MiB)
+26/12/16 08:38:46 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on hadoop-master:33479 (size: 37.8 KiB, free: 93.1 MiB)
+26/12/16 08:38:46 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:46 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 4 (MapPartitionsRDD[18] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:46 INFO TaskSchedulerImpl: Adding task set 4.0 with 1 tasks resource profile 0
+26/12/16 08:38:46 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 3) (hadoop-master, executor driver, partition 0, PROCESS_LOCAL, 7878 bytes)
+26/12/16 08:38:46 INFO Executor: Running task 0.0 in stage 4.0 (TID 3)
+26/12/16 08:38:47 INFO Executor: Finished task 0.0 in stage 4.0 (TID 3). 1793 bytes result sent to driver
+26/12/16 08:38:47 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 3) in 770 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:47 INFO TaskSchedulerImpl: Removed TaskSet 4.0, whose tasks have all completed, from pool
+26/12/16 08:38:47 INFO DAGScheduler: ResultStage 4 (parquet at NativeMethodAccessorImpl.java:0) finished in 0.984 s
+26/12/16 08:38:47 INFO DAGScheduler: Job 3 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 08:38:47 INFO TaskSchedulerImpl: Killing all running tasks in stage 4: Stage finished
+26/12/16 08:38:47 INFO DAGScheduler: Job 3 finished: parquet at NativeMethodAccessorImpl.java:0, took 1.044286 s
+26/12/16 08:38:48 INFO FileSourceStrategy: Pushed Filters:
+26/12/16 08:38:48 INFO FileSourceStrategy: Post-Scan Filters:
+26/12/16 08:38:48 INFO CodeGenerator: Code generated in 123.543336 ms
+26/12/16 08:38:48 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 360.4 KiB, free 91.3 MiB)
+26/12/16 08:38:48 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 35.7 KiB, free 91.3 MiB)
+26/12/16 08:38:49 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on hadoop-master:33479 (size: 35.7 KiB, free: 93.0 MiB)
+26/12/16 08:38:49 INFO SparkContext: Created broadcast 7 from toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18
+26/12/16 08:38:49 INFO BlockManagerInfo: Removed broadcast_5_piece0 on hadoop-master:33479 in memory (size: 91.6 KiB, free: 93.1 MiB)
+26/12/16 08:38:49 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 08:38:49 INFO BlockManagerInfo: Removed broadcast_3_piece0 on hadoop-master:33479 in memory (size: 35.1 KiB, free: 93.2 MiB)
+26/12/16 08:38:49 INFO BlockManagerInfo: Removed broadcast_6_piece0 on hadoop-master:33479 in memory (size: 37.8 KiB, free: 93.2 MiB)
+26/12/16 08:38:49 INFO CodeGenerator: Code generated in 110.703504 ms
+26/12/16 08:38:49 INFO SparkContext: Starting job: toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18
+26/12/16 08:38:49 INFO DAGScheduler: Got job 4 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) with 1 output partitions
+26/12/16 08:38:49 INFO DAGScheduler: Final stage: ResultStage 5 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18)
+26/12/16 08:38:49 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 08:38:49 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:49 INFO DAGScheduler: Submitting ResultStage 5 (MapPartitionsRDD[24] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18), which has no missing parents
+26/12/16 08:38:49 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 18.1 KiB, free 92.1 MiB)
+26/12/16 08:38:49 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 7.8 KiB, free 92.1 MiB)
+26/12/16 08:38:49 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on hadoop-master:33479 (size: 7.8 KiB, free: 93.2 MiB)
+26/12/16 08:38:49 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:49 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 5 (MapPartitionsRDD[24] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:49 INFO TaskSchedulerImpl: Adding task set 5.0 with 1 tasks resource profile 0
+26/12/16 08:38:49 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 4) (hadoop-master, executor driver, partition 0, ANY, 8346 bytes)
+26/12/16 08:38:49 INFO Executor: Running task 0.0 in stage 5.0 (TID 4)
+26/12/16 08:38:50 INFO CodeGenerator: Code generated in 46.341484 ms
+26/12/16 08:38:50 INFO FileScanRDD: Reading File path: hdfs://hadoop-master:9000/healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet/part-00000-2063d5b3-8943-4bc1-9956-363ed1eb7703-c000.snappy.parquet, range: 0-1185, partition values: [empty row]
+26/12/16 08:38:50 INFO CodecPool: Got brand-new decompressor [.snappy]
+26/12/16 08:38:50 INFO Executor: Finished task 0.0 in stage 5.0 (TID 4). 2577 bytes result sent to driver
+26/12/16 08:38:50 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 4) in 1094 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:50 INFO TaskSchedulerImpl: Removed TaskSet 5.0, whose tasks have all completed, from pool
+26/12/16 08:38:50 INFO DAGScheduler: ResultStage 5 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) finished in 1.126 s
+26/12/16 08:38:50 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 08:38:50 INFO TaskSchedulerImpl: Killing all running tasks in stage 5: Stage finished
+26/12/16 08:38:50 INFO DAGScheduler: Job 4 finished: toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18, took 1.154760 s
+26/12/16 08:38:50 INFO DAGScheduler: Registering RDD 25 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) as input to shuffle 1
+26/12/16 08:38:50 INFO DAGScheduler: Got map stage job 5 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) with 1 output partitions
+26/12/16 08:38:50 INFO DAGScheduler: Final stage: ShuffleMapStage 6 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18)
+26/12/16 08:38:50 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 08:38:50 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:51 INFO DAGScheduler: Submitting ShuffleMapStage 6 (MapPartitionsRDD[25] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18), which has no missing parents
+26/12/16 08:38:51 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 20.3 KiB, free 92.1 MiB)
+26/12/16 08:38:51 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 8.9 KiB, free 92.1 MiB)
+26/12/16 08:38:51 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on hadoop-master:33479 (size: 8.9 KiB, free: 93.2 MiB)
+26/12/16 08:38:51 INFO SparkContext: Created broadcast 9 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:51 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 6 (MapPartitionsRDD[25] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:51 INFO TaskSchedulerImpl: Adding task set 6.0 with 1 tasks resource profile 0
+26/12/16 08:38:51 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 5) (hadoop-master, executor driver, partition 0, ANY, 8335 bytes)
+26/12/16 08:38:51 INFO Executor: Running task 0.0 in stage 6.0 (TID 5)
+26/12/16 08:38:51 INFO CodeGenerator: Code generated in 20.423581 ms
+26/12/16 08:38:51 INFO FileScanRDD: Reading File path: hdfs://hadoop-master:9000/healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet/part-00000-2063d5b3-8943-4bc1-9956-363ed1eb7703-c000.snappy.parquet, range: 0-1185, partition values: [empty row]
+26/12/16 08:38:51 INFO Executor: Finished task 0.0 in stage 6.0 (TID 5). 1997 bytes result sent to driver
+26/12/16 08:38:51 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 5) in 348 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:51 INFO TaskSchedulerImpl: Removed TaskSet 6.0, whose tasks have all completed, from pool
+26/12/16 08:38:51 INFO DAGScheduler: ShuffleMapStage 6 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) finished in 0.432 s
+26/12/16 08:38:51 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 08:38:51 INFO DAGScheduler: running: Set()
+26/12/16 08:38:51 INFO DAGScheduler: waiting: Set()
+26/12/16 08:38:51 INFO DAGScheduler: failed: Set()
+26/12/16 08:38:51 INFO ShufflePartitionsUtil: For shuffle(1), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/16 08:38:51 INFO CodeGenerator: Code generated in 59.962893 ms
+26/12/16 08:38:53 INFO DAGScheduler: Got job 6 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) with 1 output partitions
+26/12/16 08:38:53 INFO DAGScheduler: Final stage: ResultStage 8 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18)
+26/12/16 08:38:53 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 7)
+26/12/16 08:38:53 INFO DAGScheduler: Missing parents: List()
+26/12/16 08:38:53 INFO DAGScheduler: Submitting ResultStage 8 (MapPartitionsRDD[30] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18), which has no missing parents
+26/12/16 08:38:53 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 33.3 KiB, free 92.1 MiB)
+26/12/16 08:38:53 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 15.5 KiB, free 92.1 MiB)
+26/12/16 08:38:53 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on hadoop-master:33479 (size: 15.5 KiB, free: 93.2 MiB)
+26/12/16 08:38:53 INFO SparkContext: Created broadcast 10 from broadcast at DAGScheduler.scala:1585
+26/12/16 08:38:53 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 8 (MapPartitionsRDD[30] at toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) (first 15 tasks are for partitions Vector(0))
+26/12/16 08:38:53 INFO TaskSchedulerImpl: Adding task set 8.0 with 1 tasks resource profile 0
+26/12/16 08:38:53 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 6) (hadoop-master, executor driver, partition 0, NODE_LOCAL, 7615 bytes)
+26/12/16 08:38:53 INFO Executor: Running task 0.0 in stage 8.0 (TID 6)
+26/12/16 08:38:54 INFO ShuffleBlockFetcherIterator: Getting 1 (396.0 B) non-empty blocks including 1 (396.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+26/12/16 08:38:54 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 10 ms
+26/12/16 08:38:54 INFO CodeGenerator: Code generated in 143.830466 ms
+26/12/16 08:38:55 INFO CodeGenerator: Code generated in 127.225592 ms
+26/12/16 08:38:55 INFO Executor: Finished task 0.0 in stage 8.0 (TID 6). 6344 bytes result sent to driver
+26/12/16 08:38:55 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 6) in 2206 ms on hadoop-master (executor driver) (1/1)
+26/12/16 08:38:55 INFO TaskSchedulerImpl: Removed TaskSet 8.0, whose tasks have all completed, from pool
+26/12/16 08:38:55 INFO DAGScheduler: ResultStage 8 (toLocalIterator at /tmp/healthstream-4b85377003ae495dbdcab8b765299e75/spark_counts.py:18) finished in 2.433 s
+26/12/16 08:38:55 INFO DAGScheduler: Job 6 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 08:38:55 INFO TaskSchedulerImpl: Killing all running tasks in stage 8: Stage finished
+COUNT,Asystole,0,100
+COUNT,Asystole,1,22
+COUNT,Bradycardia,0,43
+COUNT,Bradycardia,1,46
+COUNT,Tachycardia,0,9
+COUNT,Tachycardia,1,131
+COUNT,Ventricular_Flutter_Fib,0,52
+COUNT,Ventricular_Flutter_Fib,1,6
+COUNT,Ventricular_Tachycardia,0,252
+COUNT,Ventricular_Tachycardia,1,89
+26/12/16 08:38:56 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/12/16 08:38:56 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/16 08:38:57 INFO MemoryStore: MemoryStore cleared
+26/12/16 08:38:57 INFO BlockManager: BlockManager stopped
+26/12/16 08:38:57 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/16 08:38:57 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/16 08:38:57 INFO SparkContext: Successfully stopped SparkContext
+26/12/16 08:38:58 INFO ShutdownHookManager: Shutdown hook called
+26/12/16 08:38:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-b7c7635c-7e05-4cc8-a5cc-07ab690d92ca/pyspark-955ad969-b3d2-499e-83e0-9e287a13a01c
+26/12/16 08:38:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-e019b3c8-3ce6-449a-b4c7-0761845ed270
+26/12/16 08:38:58 INFO ShutdownHookManager: Deleting directory /tmp/spark-b7c7635c-7e05-4cc8-a5cc-07ab690d92ca
+
+real	2005m8.684s
+user	4m7.714s
+sys	1m26.895s
+drwxr-xr-x   - root supergroup          0 2026-12-14 23:13 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/mr
+-rw-r--r--   2 root supergroup          0 2026-12-14 23:13 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/mr/_SUCCESS
+-rw-r--r--   2 root supergroup        213 2026-12-14 23:13 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/mr/part-00000
+drwxr-xr-x   - root supergroup          0 2026-12-16 08:38 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet
+-rw-r--r--   2 root supergroup          0 2026-12-16 08:38 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet/_SUCCESS
+-rw-r--r--   2 root supergroup       1185 2026-12-16 08:38 /healthstream/results/healthstream-4b85377003ae495dbdcab8b765299e75/parquet/part-00000-2063d5b3-8943-4bc1-9956-363ed1eb7703-c000.snappy.parquet
+pandas matched 750 recordings
+mapreduce matched 750 recordings
+spark matched 750 recordings

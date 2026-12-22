@@ -1,0 +1,11 @@
+alarm_type,label,recordings
+Asystole,0,100
+Asystole,1,22
+Bradycardia,0,43
+Bradycardia,1,46
+Tachycardia,0,9
+Tachycardia,1,131
+Ventricular_Flutter_Fib,0,52
+Ventricular_Flutter_Fib,1,6
+Ventricular_Tachycardia,0,252
+Ventricular_Tachycardia,1,89
