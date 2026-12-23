@@ -1,0 +1,124 @@
+241 NameNode
+852 Jps
+437 SecondaryNameNode
+717 ResourceManager
+Configured Capacity: 2162202353664 (1.97 TB)
+Present Capacity: 2007685382144 (1.83 TB)
+DFS Remaining: 2007685259264 (1.83 TB)
+DFS Used: 122880 (120 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups:
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (2):
+
+Name: 172.20.0.3:9866 (hadoop-slave1.hadoop)
+Hostname: hadoop-slave1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 22266130432 (20.74 GB)
+DFS Remaining: 1003842629632 (934.90 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.85%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 14 22:44:25 GMT 2026
+Last Block Report: Mon Dec 14 22:43:23 GMT 2026
+Num of Blocks: 3
+
+
+Name: 172.20.0.4:9866 (hadoop-slave2.hadoop)
+Hostname: hadoop-slave2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 61440 (60 KB)
+Non DFS Used: 22266130432 (20.74 GB)
+DFS Remaining: 1003842629632 (934.90 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.85%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 14 22:44:26 GMT 2026
+Last Block Report: Mon Dec 14 22:43:23 GMT 2026
+Num of Blocks: 3
+
+
+2026-12-14 22:44:40,760 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at hadoop-master/172.20.0.2:8032
+Total Nodes:2
+         Node-Id	     Node-State	Node-Http-Address	Number-of-Running-Containers
+hadoop-slave1:42385	        RUNNING	hadoop-slave1:8042	                           0
+hadoop-slave2:37951	        RUNNING	hadoop-slave2:8042	                           0
+Python 3.10.12
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.1
+      /_/
+
+Using Scala version 2.12.18, OpenJDK 64-Bit Server VM, 1.8.0_402
+Branch HEAD
+Compiled by user heartsavior on 2024-02-15T11:24:58Z
+Revision fd86f85e181fc2dc0f50a096855acf83a6cc5d9c
+Url https://github.com/apache/spark
+Type --help for more information.
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
+
+<configuration>
+ <!-- Configurations for MapReduce Applications: -->
+  <property>
+       <name>mapreduce.framework.name</name>
+       <value>yarn</value>
+   </property>
+<property>
+  <name>yarn.app.mapreduce.am.env</name>
+  <value>HADOOP_MAPRED_HOME=${HADOOP_HOME}</value>
+</property>
+<property>
+  <name>mapreduce.map.env</name>
+  <value>HADOOP_MAPRED_HOME=${HADOOP_HOME}</value>
+</property>
+<property>
+  <name>mapreduce.reduce.env</name>
+  <value>HADOOP_MAPRED_HOME=${HADOOP_HOME}</value>
+</property>
+
+</configuration>

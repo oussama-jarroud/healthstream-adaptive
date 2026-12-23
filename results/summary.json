@@ -1,0 +1,65 @@
+{
+  "files": 1505,
+  "extensions": {
+    ".hea": 750,
+    ".mat": 750,
+    "none": 5
+  },
+  "extracted_bytes": 433312011,
+  "headers": 750,
+  "decoded": 750,
+  "invalid": 0,
+  "checks": {
+    "RECORDS": true,
+    "ALARMS": true,
+    "mat_pairs": true,
+    "members": true,
+    "sha256_manifest": true,
+    "public_count": true
+  },
+  "distributions": {
+    "sampling_frequency": {
+      "250": 750
+    },
+    "duration_seconds": {
+      "330.0": 375,
+      "300.0": 375
+    },
+    "num_signals": {
+      "4": 498,
+      "3": 252
+    },
+    "alarm_type": {
+      "Ventricular_Tachycardia": 341,
+      "Tachycardia": 140,
+      "Asystole": 122,
+      "Bradycardia": 89,
+      "Ventricular_Flutter_Fib": 58
+    },
+    "label": {
+      "0": 456,
+      "1": 294
+    }
+  },
+  "channels": {
+    "II": 728,
+    "V": 684,
+    "PLETH": 627,
+    "ABP": 343,
+    "RESP": 278,
+    "III": 39,
+    "MCL": 28,
+    "I": 13,
+    "aVF": 3,
+    "aVR": 3,
+    "aVL": 2
+  },
+  "missing_values": 3160622,
+  "records_with_constant_channel_last_10s": 59,
+  "records_with_missing": 108,
+  "inspected_values": 206100000,
+  "source": "https://physionet.org/files/challenge-2015/1.0.0/training.zip",
+  "archive_bytes": 338623761,
+  "sha256": "1f191ca45f555f05ae23be67c34923e2e1624051669bd24a0e49bdad7e5ef686",
+  "crc": "passed"
+}

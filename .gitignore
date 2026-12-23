@@ -254,3 +254,11 @@ logs/
 checkpoints/
 spark-warehouse/
 metastore_db/
+.env.*
+*.pem
+*.key
+credentials*.json
+*.onnx
+*.ubj
+*.parquet
+artifacts/
